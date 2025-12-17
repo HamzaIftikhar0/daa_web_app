@@ -1,0 +1,51 @@
+username,password,full_name,email,department,specialization,max_hours_per_week
+dr.ahmed,teacher123,Dr. Ahmed Khan,ahmed.khan@university.edu,Computer Science,Artificial Intelligence,20
+dr.sara,teacher123,Dr. Sara Ali,sara.ali@university.edu,Computer Science,Data Structures,20
+dr.hassan,teacher123,Dr. Hassan Raza,hassan.raza@university.edu,Computer Science,Database Systems,18
+dr.fatima,teacher123,Dr. Fatima Malik,fatima.malik@university.edu,Computer Science,Software Engineering,20
+dr.usman,teacher123,Dr. Usman Tariq,usman.tariq@university.edu,Computer Science,Web Development,20
+dr.ayesha,teacher123,Dr. Ayesha Nadeem,ayesha.nadeem@university.edu,Computer Science,Machine Learning,18
+dr.bilal,teacher123,Dr. Bilal Ahmed,bilal.ahmed@university.edu,Computer Science,Computer Networks,20
+dr.zainab,teacher123,Dr. Zainab Hassan,zainab.hassan@university.edu,Computer Science,Operating Systems,20
+dr.imran,teacher123,Dr. Imran Shah,imran.shah@university.edu,Computer Science,Algorithms,18
+dr.maria,teacher123,Dr. Maria Khan,maria.khan@university.edu,Computer Science,Programming,20
+prof.ali,teacher123,Prof. Ali Raza,ali.raza@university.edu,Software Engineering,Requirements Engineering,20
+prof.sana,teacher123,Prof. Sana Iqbal,sana.iqbal@university.edu,Software Engineering,Design Patterns,18
+prof.kamran,teacher123,Prof. Kamran Malik,kamran.malik@university.edu,Software Engineering,Agile Methodologies,20
+prof.hina,teacher123,Prof. Hina Ashraf,hina.ashraf@university.edu,Software Engineering,Testing,20
+prof.asad,teacher123,Prof. Asad Mahmood,asad.mahmood@university.edu,Software Engineering,Project Management,18
+dr.zubair,teacher123,Dr. Zubair Khan,zubair.khan@university.edu,Electrical Engineering,Circuit Theory,20
+dr.nadia,teacher123,Dr. Nadia Yousaf,nadia.yousaf@university.edu,Electrical Engineering,Electronics,20
+dr.faisal,teacher123,Dr. Faisal Aziz,faisal.aziz@university.edu,Electrical Engineering,Signals Processing,18
+dr.amina,teacher123,Dr. Amina Qadir,amina.qadir@university.edu,Electrical Engineering,Power Systems,20
+dr.rizwan,teacher123,Dr. Rizwan Haider,rizwan.haider@university.edu,Electrical Engineering,Control Systems,20
+dr.sadia,teacher123,Dr. Sadia Jamil,sadia.jamil@university.edu,Mechanical Engineering,Thermodynamics,20
+dr.talha,teacher123,Dr. Talha Amin,talha.amin@university.edu,Mechanical Engineering,Fluid Mechanics,18
+dr.kiran,teacher123,Dr. Kiran Shahid,kiran.shahid@university.edu,Mechanical Engineering,Mechanics,20
+dr.waqas,teacher123,Dr. Waqas Butt,waqas.butt@university.edu,Mechanical Engineering,Materials Science,20
+dr.maira,teacher123,Dr. Maira Saleem,maira.saleem@university.edu,Mechanical Engineering,Manufacturing,18
+prof.saeed,teacher123,Prof. Saeed Ahmad,saeed.ahmad@university.edu,Business Administration,Management,20
+prof.rabia,teacher123,Prof. Rabia Aslam,rabia.aslam@university.edu,Business Administration,Accounting,20
+prof.adnan,teacher123,Prof. Adnan Ishaq,adnan.ishaq@university.edu,Business Administration,Marketing,18
+prof.samina,teacher123,Prof. Samina Riaz,samina.riaz@university.edu,Business Administration,Finance,20
+prof.fahad,teacher123,Prof. Fahad Javed,fahad.javed@university.edu,Business Administration,Operations,20
+dr.hamza,teacher123,Dr. Hamza Bashir,hamza.bashir@university.edu,Data Science,Statistics,20
+dr.anum,teacher123,Dr. Anum Farooq,anum.farooq@university.edu,Data Science,Data Mining,18
+dr.shoaib,teacher123,Dr. Shoaib Akram,shoaib.akram@university.edu,Data Science,Big Data,20
+dr.mehwish,teacher123,Dr. Mehwish Riaz,mehwish.riaz@university.edu,Data Science,Data Visualization,20
+dr.nabeel,teacher123,Dr. Nabeel Siddiqui,nabeel.siddiqui@university.edu,Computer Science,Cloud Computing,18
+dr.javeria,teacher123,Dr. Javeria Naz,javeria.naz@university.edu,Computer Science,Mobile Development,20
+dr.salman,teacher123,Dr. Salman Iftikhar,salman.iftikhar@university.edu,Computer Science,Security,20
+dr.rafia,teacher123,Dr. Rafia Mumtaz,rafia.mumtaz@university.edu,Computer Science,HCI,18
+dr.kashif,teacher123,Dr. Kashif Mehmood,kashif.mehmood@university.edu,Computer Science,Compiler Design,20
+dr.shaista,teacher123,Dr. Shaista Rauf,shaista.rauf@university.edu,Computer Science,Theory of Computation,20
+prof.arif,teacher123,Prof. Arif Butt,arif.butt@university.edu,Computer Science,Computer Graphics,18
+prof.sumera,teacher123,Prof. Sumera Khan,sumera.khan@university.edu,Computer Science,Parallel Computing,20
+prof.yasir,teacher123,Prof. Yasir Abbasi,yasir.abbasi@university.edu,Software Engineering,DevOps,20
+prof.sadaf,teacher123,Prof. Sadaf Noor,sadaf.noor@university.edu,Software Engineering,Quality Assurance,18
+prof.omer,teacher123,Prof. Omer Farooq,omer.farooq@university.edu,Electrical Engineering,Communication Systems,20
+prof.shazia,teacher123,Prof. Shazia Parveen,shazia.parveen@university.edu,Electrical Engineering,Electromagnetics,20
+prof.farhan,teacher123,Prof. Farhan Latif,farhan.latif@university.edu,Mechanical Engineering,Heat Transfer,18
+prof.saima,teacher123,Prof. Saima Bashir,saima.bashir@university.edu,Mechanical Engineering,Dynamics,20
+prof.junaid,teacher123,Prof. Junaid Akhtar,junaid.akhtar@university.edu,Business Administration,Entrepreneurship,20
+prof.nazia,teacher123,Prof. Nazia Anjum,nazia.anjum@university.edu,Business Administration,HR Management,18

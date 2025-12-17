@@ -1,0 +1,51 @@
+course_code,course_name,credit_hours,course_type,department,semester
+CS101,Introduction to Programming,3,theory,Computer Science,1
+CS102,Programming Lab,1,lab,Computer Science,1
+CS103,Digital Logic Design,3,theory,Computer Science,1
+CS104,Digital Logic Lab,1,lab,Computer Science,1
+CS105,Calculus I,3,theory,Computer Science,1
+CS201,Data Structures,3,theory,Computer Science,2
+CS202,Data Structures Lab,1,lab,Computer Science,2
+CS203,Object Oriented Programming,3,theory,Computer Science,2
+CS204,OOP Lab,1,lab,Computer Science,2
+CS205,Discrete Mathematics,3,theory,Computer Science,2
+CS301,Database Systems,3,theory,Computer Science,3
+CS302,Database Lab,1,lab,Computer Science,3
+CS303,Computer Networks,3,theory,Computer Science,3
+CS304,Networks Lab,1,lab,Computer Science,3
+CS305,Operating Systems,3,theory,Computer Science,3
+CS401,Software Engineering,3,theory,Computer Science,4
+CS402,SE Lab,1,lab,Computer Science,4
+CS403,Web Development,3,theory,Computer Science,4
+CS404,Web Dev Lab,1,lab,Computer Science,4
+CS405,Computer Architecture,3,theory,Computer Science,4
+CS501,Artificial Intelligence,3,theory,Computer Science,5
+CS502,AI Lab,1,lab,Computer Science,5
+CS503,Machine Learning,3,theory,Computer Science,5
+CS504,ML Lab,1,lab,Computer Science,5
+CS505,Compiler Construction,3,theory,Computer Science,5
+CS601,Mobile App Development,3,theory,Computer Science,6
+CS602,Mobile Dev Lab,1,lab,Computer Science,6
+CS603,Cloud Computing,3,theory,Computer Science,6
+CS604,Cloud Lab,1,lab,Computer Science,6
+CS605,Information Security,3,theory,Computer Science,6
+SE101,Introduction to Software Engineering,3,theory,Software Engineering,1
+SE102,Programming Fundamentals,3,theory,Software Engineering,1
+SE103,Programming Lab,1,lab,Software Engineering,1
+SE201,Software Requirements Engineering,3,theory,Software Engineering,2
+SE202,Software Design Patterns,3,theory,Software Engineering,2
+SE203,Agile Development,3,theory,Software Engineering,2
+EE101,Circuit Analysis,3,theory,Electrical Engineering,1
+EE102,Circuit Lab,1,lab,Electrical Engineering,1
+EE103,Engineering Mathematics,3,theory,Electrical Engineering,1
+EE201,Electronics I,3,theory,Electrical Engineering,2
+EE202,Electronics Lab,1,lab,Electrical Engineering,2
+EE203,Signals and Systems,3,theory,Electrical Engineering,2
+ME101,Engineering Mechanics,3,theory,Mechanical Engineering,1
+ME102,Mechanics Lab,1,lab,Mechanical Engineering,1
+ME103,Engineering Drawing,3,theory,Mechanical Engineering,1
+ME201,Thermodynamics,3,theory,Mechanical Engineering,2
+ME202,Thermo Lab,1,lab,Mechanical Engineering,2
+ME203,Fluid Mechanics,3,theory,Mechanical Engineering,2
+BBA101,Principles of Management,3,theory,Business Administration,1
+BBA102,Financial Accounting,3,theory,Business Administration,1
